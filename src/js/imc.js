@@ -43,5 +43,6 @@ export function clasificarIMC(imc) {
   if (imc < 18.5) return 'Bajo peso';
   if (imc < 25) return 'Normal';
   if (imc < 30) return 'Sobrepeso';
-  return 'Obesidad';
+  if (imc < 35) return 'Obesidad';
+  return 'Obesidad severa';
 }
