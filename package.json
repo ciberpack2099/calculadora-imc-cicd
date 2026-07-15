@@ -1,0 +1,19 @@
+{
+  "name": "calculadora-imc-cicd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prueba de concepto de CI/CD con GitHub Actions: calculadora de Índice de Masa Corporal.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node scripts/check.js",
+    "test": "node --test tests/imc.test.js",
+    "build": "node scripts/build.js",
+    "verify": "npm run check && npm test && npm run build",
+    "serve": "node scripts/serve.js",
+    "start": "npm run build && npm run serve"
+  },
+  "license": "MIT"
+}

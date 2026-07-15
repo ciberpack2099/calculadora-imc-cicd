@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Calculadora de IMC usada para demostrar CI/CD con GitHub Actions.">
+<title>Calculadora de IMC</title>
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+<main class="contenedor">
+<section class="tarjeta" aria-labelledby="titulo-principal">
+<p class="etiqueta">Gestión de la Configuración del Software</p>
+<h1 id="titulo-principal">Calculadora de Índice de Masa Corporal</h1>
+<p class="introduccion">
+Ingrese su peso en kilogramos y su estatura en metros para calcular el
+IMC y su clasificación.
+</p>
+<form id="formulario-imc" novalidate>
+<div class="campos">
+<label>
+Peso (kg)
+<input id="peso" name="peso" type="number" min="1" max="400" step="0.1" required>
+</label>
+<label>
+Estatura (m)
+<input id="estatura" name="estatura" type="number" min="0.3" max="2.75" step="0.01" required>
+</label>
+</div>
+<div class="acciones">
+<button type="submit">Calcular IMC</button>
+<button id="boton-limpiar" type="button" class="secundario">Limpiar</button>
+</div>
+</form>
+<section id="resultado" class="resultado" aria-live="polite" hidden>
+<h2>Resultado</h2>
+<p id="imc"></p>
+<p id="clasificacion"></p>
+</section>
+<p id="mensaje-error" class="error" role="alert" hidden></p>
+<footer>Versión 1.0.0 - Prueba de concepto CI/CD</footer>
+</section>
+</main>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>
